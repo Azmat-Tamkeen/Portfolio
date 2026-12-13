@@ -33,8 +33,8 @@ const achievements: Achievement[] = [
     org: "MGIT",
     desc: "Awarded an Academic Topper Certificate and Medal for outstanding academic performance in the first year of B.Tech.",
     tag: "Academic Topper",
-    file: "/certificates/mgit-first-year-academic-topper.pdf",
-    fileType: "pdf",
+    file: "/certificates/Academic-certificate.jpeg",
+    fileType: "image",
   },
   {
     id: "hackathon-participant",
@@ -43,8 +43,8 @@ const achievements: Achievement[] = [
     org: "MGIT",
     desc: "Participated in the MGIT Hackathon, demonstrating problem-solving, innovation, and teamwork skills.",
     tag: "Hackathon",
-    file: "/certificates/mgit-hackathon-participation.pdf",
-    fileType: "pdf",
+    file: "/certificates/mgit-hackathon-participation.jpeg",
+    fileType: "image",
   },
 ];
 

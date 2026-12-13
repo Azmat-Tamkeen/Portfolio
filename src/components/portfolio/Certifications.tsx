@@ -40,6 +40,42 @@ const certifications: Certificate[] = [
     file: "/certificates/python-essentials.jpeg",
     fileType: "image",
   },
+
+  {
+    id: "tata-genai-data-analytics",
+    title: "GenAI Powered Data Analytics Job Simulation",
+    issuer: "Tata / Forage",
+    icon: Cpu,
+    file: "/certificates/Data-Analytics.pdf",
+    fileType: "pdf",
+  },
+
+  {
+    id: "servicenow-virtual-internship",
+    title: "ServiceNow Virtual Internship Program",
+    issuer: "ServiceNow / AICTE / SmartBridge",
+    icon: Cpu,
+    file: "/certificates/servicenow-virtual-internship.pdf",
+    fileType: "pdf",
+  },
+  {
+    id: "ibm-ai-fundamentals",
+    title: "AI Fundamentals: Foundations for Understanding AI",
+    issuer: "IBM SkillsBuild",
+    icon: Code2,
+    file: "/certificates/ibm-ai-fundamentals.pdf",
+    fileType: "pdf",
+  },
+
+  {
+    id: "deloitte-data-analytics",
+    title: "Data Analytics Job Simulation",
+    issuer: "Deloitte / Forage",
+    icon: Code2,
+    file: "/certificates/Gen-AI-Data-Analytics.pdf",
+    fileType: "pdf",
+  },
+
 ];
 
 const buildDownloadName = (c: Certificate) => {

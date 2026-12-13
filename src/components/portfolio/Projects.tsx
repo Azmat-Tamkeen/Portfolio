@@ -5,7 +5,7 @@ import { Github, ExternalLink, Zap, CheckCircle2 } from "lucide-react";
 // View Code links to the repository once the GitHub repo URL is set below.
 const projectGithubUrl = "https://github.com/Azmat-Tamkeen/electricity-consumption-optimizer";
 // Live Demo is enabled only when a working deployed application URL is available.
-const projectDemoUrl = ""; // add the deployed app URL here when it is ready
+const projectDemoUrl = "https://electricity-consumption-optimizer-fzb0.onrender.com"; // add the deployed app URL here when it is ready
 
 const project = {
   title: "Electricity Consumption & Optimizer System",
